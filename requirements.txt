@@ -1,0 +1,8 @@
+streamlit
+youtube-transcript-api
+langchain-text-splitters
+langchain-community
+langchain-groq
+sentence-transformers
+faiss-cpu
+python-dotenv
